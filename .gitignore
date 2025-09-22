@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 *.pyo
 lab_01/
+.gh_config/
